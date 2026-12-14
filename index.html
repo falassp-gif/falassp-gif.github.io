@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Falas Pamasa portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a maintenance engineer in automotive suspension spring manufacturing. It shows a coil spring illustration, four work areas (mechanical, electrical, utility, tooling), an experience timeline, measured case studies, skills and contact details. Styled in steel blue and hot-coil orange, like an industrial résumé site ready for GitHub Pages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1a24);--ink:light-dark(#14212c,#e8eef3);--mute:light-dark(#4d5c69,#a3b2bf);--steel:light-dark(#23405a,#16324a);--panel:light-dark(#eef2f5,#152634);--line:light-dark(#d5dde3,#2a3d4d);--hot:#ff5a1f;--hot-ink:light-dark(#c63c0a,#ff7a45)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,46px);margin-bottom:12px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:72px 0}
+a{color:inherit}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 32px}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--steel);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+nav b{font:700 22px "Barlow Condensed",sans-serif;margin-right:auto}
+nav b span{color:var(--hot)}
+nav .links{display:flex;gap:18px;overflow-x:auto;font-size:15px}
+nav .links a{text-decoration:none;opacity:.85;padding:10px 0;flex:none}
+nav .links a:hover,nav .links a:focus-visible{opacity:1;color:var(--hot)}
+</style>
+<nav><div class="wrap"><b>Falas Pamasa<span>.</span></b>
+<div class="links"><a href="#scope">Scope</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--steel);color:#fff;padding:56px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero .tag{color:var(--hot);font-weight:600;margin:0 0 10px}
+.hero h1{font-size:clamp(40px,6.5vw,72px)}
+.hero p.sub{font-size:19px;color:#c9d6e1;max-width:46ch;margin:18px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--hot)}
+.btn.p{background:var(--hot);color:#1a0d06}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#3b5a75;border-top:1px solid #3b5a75}
+.stats div{background:var(--steel);padding:16px 0 22px}
+.stats strong{display:block;font:700 34px "Barlow Condensed",sans-serif;color:var(--hot)}
+.stats span{font-size:14px;color:#c9d6e1}
+.spring{width:100%;height:auto;display:block}
+.spring text{font:600 15px Barlow,sans-serif;fill:#fff}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.spring{max-width:440px;margin:0 auto}}
+</style>
+<header class="hero"><div class="wrap">
+<div>
+<p class="tag">Maintenance Shift Leader · Mechanical Engineer</p>
+<h1>Keeping coil spring lines running, safe and on time.</h1>
+<p class="sub">Leading a maintenance shift for the Hot Coil Spring &amp; Stabilizer Bar area at PT. Indospring, Tbk, covering mechanical, electrical, utility and tooling.</p>
+<div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="stats">
+<div><strong>&lt;4%</strong><span>Stabilizer Bar downtime</span></div>
+<div><strong>−12%</strong><span>Hot Coil maintenance cost per kg</span></div>
+<div><strong>4+ yrs</strong><span>Leading a maintenance shift</span></div>
+</div>
+</div>
+<svg class="spring" viewBox="0 0 520 520" role="img" aria-label="Coil spring drawing labelled with the four maintenance areas">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8fa6b8"/><stop offset=".5" stop-color="#e6edf2"/><stop offset="1" stop-color="#6f8799"/></linearGradient></defs>
+<rect x="150" y="40" width="220" height="16" rx="4" fill="#3b5a75"/>
+<rect x="150" y="464" width="220" height="16" rx="4" fill="#3b5a75"/>
+<g id="coils" fill="none" stroke-linecap="round"></g>
+<g stroke="#ff5a1f" stroke-width="2" fill="#ff5a1f">
+<line x1="355" y1="110" x2="420" y2="90"/><circle cx="355" cy="110" r="5"/>
+<line x1="165" y1="200" x2="95" y2="180"/><circle cx="165" cy="200" r="5"/>
+<line x1="355" y1="300" x2="420" y2="320"/><circle cx="355" cy="300" r="5"/>
+<line x1="165" y1="400" x2="95" y2="420"/><circle cx="165" cy="400" r="5"/>
+</g>
+<text x="425" y="94">Mechanical</text>
+<text x="90" y="176" text-anchor="end">Electrical</text>
+<text x="425" y="326">Utility</text>
+<text x="90" y="426" text-anchor="end">Tooling</text>
+</svg>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:start}
+.about .card{background:var(--panel);border-radius:10px;padding:24px}
+.about dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:15px}
+.about dt{color:var(--mute)}
+.about dd{margin:0;font-weight:600}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap about">
+<div><h2>About me</h2>
+<p>I'm a mechanical engineer and Maintenance Shift Leader at PT. Indospring, Tbk, a maker of automotive suspension springs. Since September 2022 I've led a team of four keeping the Hot Coil Spring and Stabilizer Bar machines and utilities ready for production at any time.</p>
+<p>My work covers maintenance planning, root cause analysis, spare part inventory control and running the maintenance workshop. I like finding why a machine keeps failing and fixing it for good. Before industry, I did materials research on PVD coatings at ITS and plant inspection at PT Petrokimia Gresik.</p></div>
+<div class="card"><dl>
+<dt>Role</dt><dd>Maintenance Shift Leader</dd>
+<dt>Company</dt><dd>PT. Indospring, Tbk</dd>
+<dt>Area</dt><dd>Hot Coil Spring &amp; Stabilizer Bar</dd>
+<dt>Team</dt><dd>4 technicians</dd>
+<dt>Location</dt><dd>Surabaya / Gresik, East Java</dd>
+<dt>Education</dt><dd>Diploma, Mechanical Engineering, ITS (2020)</dd>
+</dl></div>
+</div></section>
+
+<style>
+#scope{background:var(--panel)}
+.areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.area{background:var(--bg);border-radius:10px;padding:22px;border-top:4px solid var(--steel)}
+.area:first-child{border-top-color:var(--hot)}
+.area svg{width:40px;height:40px;stroke:var(--hot-ink);fill:none;stroke-width:2}
+.area h3{font-size:26px;margin:10px 0 8px}
+.area ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.area li{margin-bottom:4px}
+.share{margin-top:28px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:15px;margin-bottom:8px}
+.bar i{display:block;height:12px;border-radius:6px;background:var(--steel)}
+.bar:first-child i{background:var(--hot)}
+.bar b{text-align:right}
+@media(max-width:980px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.areas{grid-template-columns:1fr}}
+</style>
+<section id="scope"><div class="wrap">
+<h2>Work scope</h2>
+<p class="lead">Four areas of maintenance across the Hot Coil Spring and Stabilizer Bar lines.</p>
+<div class="areas" id="areas"></div>
+
+</div></section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.tl>li{position:relative;padding:0 0 32px 28px}
+.tl>li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--hot)}
+.tl .when{font-size:14px;color:var(--hot-ink);font-weight:600}
+.tl h3{font-size:26px;margin:2px 0}
+.tl .co{color:var(--mute);margin:0 0 8px}
+.tl ul{margin:0;padding-left:18px}
+.tl ul li{margin-bottom:4px}
+</style>
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<p class="lead">From plant inspection and materials research to leading a production maintenance shift.</p>
+<ol class="tl" id="tl"></ol>
+</div></section>
+
+<style>
+#projects{background:var(--steel);color:#fff}
+#projects .lead{color:#c9d6e1}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.case{background:#1a3449;border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.case .k{font-size:13px;color:var(--hot);font-weight:600}
+.case h3{font-size:26px}
+.case p{margin:0;color:#d5e0e9;font-size:15px}
+.case .res{margin-top:auto;padding-top:12px;border-top:1px solid #35546e;font-weight:600;color:#fff}
+.case .res b{color:var(--hot);font:700 30px "Barlow Condensed",sans-serif;margin-right:6px}
+#projects .note{color:#c9d6e1}
+@media(max-width:980px){.cases{grid-template-columns:1fr}}
+</style>
+<section id="projects"><div class="wrap">
+<h2>Case studies</h2>
+<p class="lead">Measured results from the Hot Coil Line and Stabilizer Bar area.</p>
+<div class="cases" id="cases"></div>
+
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.sk h3{font-size:24px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+@media(max-width:820px){.sk{grid-template-columns:1fr}}
+</style>
+<section id="skills"><div class="wrap">
+<h2>Skills &amp; certifications</h2>
+
+<div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+#contact{background:var(--panel)}
+.ct{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ct a,.ct div{display:block;background:var(--bg);border-radius:10px;padding:20px;text-decoration:none;border:1px solid var(--line)}
+.ct small{display:block;color:var(--mute);font-size:14px}
+.ct strong{font-size:17px;overflow-wrap:anywhere}
+.ct a:hover,.ct a:focus-visible{border-color:var(--hot)}
+footer{background:var(--steel);color:#c9d6e1;font-size:14px;padding:22px 0}
+@media(max-width:980px){.ct{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ct{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="wrap">
+<h2>Let's talk</h2>
+<p class="lead">Open to maintenance engineering roles and collaboration in automotive manufacturing.</p>
+<div class="ct">
+<a href="https://www.linkedin.com/in/falas-pamasa-ab3339372/"><small>LinkedIn</small><strong>falas-pamasa</strong></a>
+<a href="mailto:falassp@gmail.com"><small>Email</small><strong>falassp@gmail.com</strong></a>
+<a href="https://wa.me/6289527484653"><small>Phone / WhatsApp</small><strong>+62 895 2748 4653</strong></a>
+<div><small>Location</small><strong>Surabaya, East Java, Indonesia</strong></div>
+</div>
+</div></section>
+<footer><div class="wrap">© 2026 Falas Pamasa · Hosted on GitHub Pages</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// Spring coils
+const g=document.getElementById('coils');
+let s='';const n=8,top=62,bot=458,step=(bot-top)/n;
+const k=step*.42;
+for(let i=0;i<n;i++){const y=top+i*step+step*.5;
+s+=`<path d="M160 ${y} C 160 ${y-k}, 360 ${y-step*.5-k}, 360 ${y-step*.5}" stroke="#4f6c84" stroke-width="20"/>`;}
+for(let i=0;i<n;i++){const y=top+i*step+step*.5;
+s+=`<path d="M160 ${y} C 160 ${y+k}, 360 ${y+step*.5+k}, 360 ${y+step*.5}" stroke="url(#g)" stroke-width="22"/>`;}
+g.innerHTML=s;
+
+const icons={
+mech:'<circle cx="20" cy="20" r="6"/><path d="M20 4v5M20 31v5M4 20h5M31 20h5M8.7 8.7l3.5 3.5M27.8 27.8l3.5 3.5M8.7 31.3l3.5-3.5M27.8 12.2l3.5-3.5"/>',
+elec:'<path d="M22 4 9 23h10l-2 13 13-19H20z"/>',
+util:'<path d="M20 5c6 8 10 13 10 18a10 10 0 0 1-20 0c0-5 4-10 10-18z"/>',
+tool:'<path d="M26 6a7 7 0 0 0-8 9L6 27l7 7 12-12a7 7 0 0 0 9-8l-4 4-5-1-1-5z"/>'};
+const areas=[
+{i:'mech',t:'Mechanical',l:['Coiling machines, conveyors, gearboxes','Bearings, hydraulics and pneumatics','Shot peening and press equipment','Preventive maintenance schedules']},
+{i:'elec',t:'Electrical',l:['Motors, inverters and drives','PLC and sensor troubleshooting','Induction / furnace heating control','Panel wiring and safety circuits']},
+{i:'util',t:'Utility',l:['Air compressors and dryers','Cooling water and quench systems','Power distribution and gensets','Boilers, pumps and piping']},
+{i:'tool',t:'Tooling',l:['Coiling tools: mandrels, pitch tools, guides','Tool dimension checks and records','Tool life tracking and replacement','Setup support for model changes']}];
+document.getElementById('areas').innerHTML=areas.map(a=>`<div class="area"><svg viewBox="0 0 40 40">${icons[a.i]}</svg><h3>${a.t}</h3><ul>${a.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+
+const tl=[
+{w:'Sep 2022 – Present',t:'Maintenance Shift Leader',c:'PT. Indospring, Tbk · Gresik',l:['Lead a team of 4 keeping Hot C/S &amp; SB machines and utilities ready for production','Plan monthly and annual maintenance schedules around production plans','Root cause analysis and corrective/preventive actions so failures don\'t repeat','Design machine modifications to improve productivity and spare part use','Spare part inventory control and maintenance workshop management','Coordinate with Production, Engineering &amp; QC, Commercial and PPIC','Enforce K3 safety and 5R standards, with authority to stop work']},
+{w:'Apr 2020 – May 2022',t:'Research Assistant Lecturer',c:'Institut Teknologi Sepuluh Nopember (ITS) · Surabaya',l:['Research on bone implant materials as alternatives to SS316L','Studied ST-37 and ST-41 steel coated with TiN and other materials by PVD','Designed methods, collected data and reviewed literature']},
+{w:'Aug 2018 – Sep 2018',t:'Inspection Engineer Helper',c:'PT Petrokimia Gresik · Plant 3',l:['Damage analysis and heat exchanger material replacement planning in the sulfuric acid plant','Ultrasonic thickness and visual inspections','Ranked corrosion, leak and defect findings for repair']},
+{w:'Graduated Mar 2020',t:'Diploma in Mechanical Engineering',c:'Institut Teknologi Sepuluh Nopember (ITS) · Surabaya',l:[]}];
+document.getElementById('tl').innerHTML=tl.map(e=>`<li><div class="when">${e.w}</div><h3>${e.t}</h3><p class="co">${e.c}</p>${e.l.length?`<ul>${e.l.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</li>`).join('');
+
+const cases=[
+{k:'Hot Coil Line · Cost',t:'Lower maintenance cost per kg',p:'Better maintenance planning, root cause fixes and tighter spare part control brought Hot Coil Line maintenance cost down from Rp 1,475/kg to Rp 1,296/kg.',r:['−12%','Rp 1,475 → Rp 1,296 per kg']},
+{k:'Hot Coil Line · Energy',t:'Lower energy cost per kg',p:'Monitored electricity and gas use of machines and utilities and acted on waste, cutting Hot Coil Line energy cost from Rp 2,388/kg to Rp 2,325/kg.',r:['−2.6%','Rp 2,388 → Rp 2,325 per kg']},
+{k:'Stabilizer Bar · Reliability',t:'Downtime kept under 4%',p:'Analyzed breakdown causes and applied corrective and preventive actions so the same failures didn\'t come back, keeping Stabilizer Bar downtime below 4%.',r:['&lt;4%','Stabilizer Bar downtime']}];
+document.getElementById('cases').innerHTML=cases.map(c=>`<article class="case"><div class="k">${c.k}</div><h3>${c.t}</h3><p>${c.p}</p><div class="res"><b>${c.r[0]}</b>${c.r[1]}</div></article>`).join('');
+
+const sk=[
+['Maintenance',['Preventive Maintenance','Maintenance Scheduling','Maintenance Records','Maintenance Prioritization','Root Cause Analysis','Troubleshooting','Spare Part Inventory Control','Workshop Management']],
+['Leadership &amp; tools',['Team Leadership','Teamwork and Collaboration','Decision-Making','AutoCAD','SOLIDWORKS','Microsoft Office','Basic PLC']],
+['Certifications &amp; awards',['Basic PLC-Based Electronics User License (Nov 2026)','QCC 3rd Place, Engine &amp; Chassis Category']]];
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div><h3>${h}</h3><div class="chips">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
